@@ -55,7 +55,6 @@ A comprehensive real-time monitoring and incident management system powered by A
 ### 1. Clone the Repository
 ```bash
 git clone <repository-url>
-cd hackathon/hack
 ```
 
 ### 2. Backend Setup
@@ -134,7 +133,7 @@ The frontend will start on `http://localhost:5173`
 ## 📁 Project Structure
 
 ```
-hack/
+AI_EVENT_MONITOR/
 ├── backend/                    # Node.js/Express backend
 │   ├── controllers/           # Request handlers
 │   ├── models/               # MongoDB schemas
